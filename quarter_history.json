@@ -234,14 +234,14 @@
   "2026-Q2": {
     "UGSU01-147": {
       "summary": "One MDM",
-      "due_date_en_q": "2026-12-18",
+      "due_date_en_q": "2027-01-02",
       "primera_vez": "2026-07-10",
       "ultima_vez": "2026-12-22",
       "status_en_q": "In Progress"
     },
     "UGSU01-167": {
       "summary": "669 Control de acceso y red caseta Guadalajara",
-      "due_date_en_q": "2026-12-18",
+      "due_date_en_q": "2027-01-02",
       "primera_vez": "2026-07-15",
       "ultima_vez": "2026-12-22",
       "status_en_q": "In Progress"
@@ -367,7 +367,7 @@
     },
     "UGSU01-49": {
       "summary": "609 Sensores de vapeo y agresiones para baños LT",
-      "due_date_en_q": "2026-12-18",
+      "due_date_en_q": "2027-01-02",
       "primera_vez": "2026-09-21",
       "ultima_vez": "2026-12-22",
       "status_en_q": "In Progress"
@@ -416,7 +416,7 @@
     },
     "UGSU01-169": {
       "summary": "664 Automatización de Software Académico (Adobe)",
-      "due_date_en_q": "2026-12-18",
+      "due_date_en_q": "2027-01-02",
       "primera_vez": "2026-10-22",
       "ultima_vez": "2026-12-22",
       "status_en_q": "In Progress"
