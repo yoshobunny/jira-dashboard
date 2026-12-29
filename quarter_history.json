@@ -448,6 +448,13 @@
       "primera_vez": "2026-12-02",
       "ultima_vez": "2026-12-28",
       "status_en_q": "In Progress"
+    },
+    "UGSU01-171": {
+      "summary": "652 Uso tarjeta corporativa AMEX (Reporte)",
+      "due_date_en_q": "2026-12-29",
+      "primera_vez": "2026-12-28",
+      "ultima_vez": "2026-12-28",
+      "status_en_q": "Done"
     }
   },
   "2026-Q3": {
@@ -492,6 +499,13 @@
       "primera_vez": "2026-11-20",
       "ultima_vez": "2026-12-28",
       "status_en_q": "To Do"
+    },
+    "UGSU01-151": {
+      "summary": "624 Campus Connect Mexicali",
+      "due_date_en_q": "2027-02-26",
+      "primera_vez": "2026-12-28",
+      "ultima_vez": "2026-12-28",
+      "status_en_q": "In Progress"
     }
   },
   "2026-Q4": {
